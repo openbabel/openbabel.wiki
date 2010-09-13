@@ -1,5 +1,1 @@
-The Open Babel wiki can be found "here":http://openbabel.org/wiki/ .
-
-Other useful links:
-"API documentation":http://openbabel.org/api/
-"SourceForge Project":http://sourceforge.net/projects/openbabel
+Welcome to the openbabel wiki!
